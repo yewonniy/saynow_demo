@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SayNow Intro</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="shell">
+    <section class="phone phone-intro">
+        <div class="intro-screen">
+            <div class="intro-copy">
+                <h1>
+                    외국인 앞에서<br>
+                    말이 안나와?<br><br>
+                    문제는<br>
+                    <span class="intro-highlight">완벽하게 말하려는 강박</span>이야
+                </h1>
+            </div>
+
+            <a th:href="@{/intro}" class="button button-primary button-block link-button">다음으로</a>
+        </div>
+    </section>
+</main>
+</body>
+</html>

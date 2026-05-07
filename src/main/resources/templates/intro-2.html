@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SayNow Challenge</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<main class="shell">
+    <section class="phone phone-intro">
+        <div class="intro-screen">
+            <div class="intro-copy">
+                <h1>
+                    입국심사에서 물어보는<br>
+                    두 가지 질문을<br><br>
+                    3초 안에 대답하지 못하면<br>
+                    영어 허투로 공부한거야
+                </h1>
+            </div>
+
+            <a th:href="@{/practice}" class="button button-primary button-block link-button">도전하기</a>
+        </div>
+    </section>
+</main>
+</body>
+</html>
